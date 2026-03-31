@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBox — Каталог Xbox</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script defer src="{{ url_for('static', filename='js/cart.js') }}"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1>GameBox</h1>
+            <nav class="header-nav">
+                <a href="{{ url_for('index') }}">Главная</a>
+                <a class="cart-link" href="{{ url_for('cart') }}">Корзина (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-section">
+            <h2>Каталог Xbox</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('xbox_series_x_image') }}" alt="Xbox Series X">
+                    </div>
+                    <h3>Xbox Series X</h3>
+                    <p class="product-price">69 990 ₽</p>
+                    <p class="product-desc">Самая мощная консоль Xbox с поддержкой 4K, быстрым SSD и дисководом.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('xbox_series_s_image') }}" alt="Xbox Series S">
+                    </div>
+                    <h3>Xbox Series S</h3>
+                    <p class="product-price">44 990 ₽</p>
+                    <p class="product-desc">Компактная и доступная цифровая консоль Xbox нового поколения.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('xbox_one_s_image') }}" alt="Xbox One S 1TB">
+                    </div>
+                    <h3>Xbox One S 1TB</h3>
+                    <p class="product-price">29 990 ₽</p>
+                    <p class="product-desc">Консоль предыдущего поколения с поддержкой HDR и большим выбором игр.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('xbox_controller_image') }}" alt="Беспроводной геймпад Xbox">
+                    </div>
+                    <h3>Беспроводной геймпад Xbox</h3>
+                    <p class="product-price">6 990 ₽</p>
+                    <p class="product-desc">Обновлённый контроллер Xbox с улучшенным хватом и Bluetooth‑подключением.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('xbox_game_pass_image') }}" alt="Xbox Game Pass Ultimate">
+                    </div>
+                    <h3>Подписка Xbox Game Pass Ultimate 3 месяца</h3>
+                    <p class="product-price">2 490 ₽</p>
+                    <p class="product-desc">Доступ к сотням игр на Xbox и PC, а также Xbox Cloud Gaming.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('forza_horizon_5_image') }}" alt="Forza Horizon 5">
+                    </div>
+                    <h3>Forza Horizon 5</h3>
+                    <p class="product-price">5 990 ₽</p>
+                    <p class="product-desc">Гоночный эксклюзив в открытом мире для консолей Xbox.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

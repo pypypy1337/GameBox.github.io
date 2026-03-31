@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBox — О нас</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script defer src="{{ url_for('static', filename='js/cart.js') }}"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1>GameBox</h1>
+            <nav class="header-nav">
+                <a href="{{ url_for('index') }}">Главная</a>
+                <a class="cart-link" href="{{ url_for('cart') }}">Корзина (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <h2>О нас</h2>
+            <h3>Мы не просто продаем игровые приставки, мы создаем точку входа в ваше следующее приключение.<br>
+                Моя история началась с простой пары по курсовой работе:<br>
+                в 2026 году я не знал, на какую тему мне сделать сайт и тут кто-то всевышний предложил мне сделать сайт по продаже приставок и я загорелся этой идеей</h3>
+        </section>
+    </main>
+</body>
+</html>

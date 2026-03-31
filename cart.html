@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBox — Корзина</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script defer src="{{ url_for('static', filename='js/cart.js') }}"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1>GameBox</h1>
+            <nav class="header-nav">
+                <a href="{{ url_for('index') }}">Главная</a>
+                <a class="cart-link" href="{{ url_for('cart') }}">Корзина (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-section">
+            <h2>Корзина</h2>
+            <div id="cart-items" class="cart-items"></div>
+            <div class="cart-footer">
+                <p id="cart-total">Итого: 0 ₽</p>
+                <button id="clear-cart" class="product-btn" type="button">Очистить корзину</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

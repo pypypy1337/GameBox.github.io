@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBox</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script defer src="{{ url_for('static', filename='js/cart.js') }}"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1>GameBox</h1>
+            <nav class="header-nav">
+                <a href="{{ url_for('index') }}">Главная</a>
+                <a class="cart-link" href="{{ url_for('cart') }}">Корзина (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <h2>О нас</h2>
+            <h3>Мы не просто продаем игровые приставки, мы создаем точку входа в ваше следующее приключение.<br>
+                Моя история началась с простой пары по курсовой работе:<br>
+                в 2026 году я не знал, на какую тему мне сделать сайт и тут кто-то всевышний предложил мне сделать сайт по продаже приставок и я загорелся этой идеей</h3>
+        </section>
+
+        <section id="catalog" class="catalog-section">
+            <h2>Категории консолей</h2>
+            <div class="catalog-grid">
+                <a class="catalog-card" href="{{ url_for('catalog_playstation') }}">
+                    <span>PlayStation</span>
+                    <img class="catalog-logo" src="{{ url_for('playstation_logo') }}" alt="PlayStation логотип">
+                </a>
+                <a class="catalog-card" href="{{ url_for('catalog_xbox') }}">
+                    <span>Xbox</span>
+                    <img class="catalog-logo" src="{{ url_for('xbox_logo') }}" alt="Xbox логотип">
+                </a>
+                <a class="catalog-card" href="{{ url_for('catalog_nintendo') }}">
+                    <span>Nintendo</span>
+                    <img class="catalog-logo" src="{{ url_for('nintendo_logo') }}" alt="Nintendo логотип">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-copy">© 2026 GameBox. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>

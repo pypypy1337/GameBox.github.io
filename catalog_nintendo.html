@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBox — Каталог Nintendo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script defer src="{{ url_for('static', filename='js/cart.js') }}"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1>GameBox</h1>
+            <nav class="header-nav">
+                <a href="{{ url_for('index') }}">Главная</a>
+                <a class="cart-link" href="{{ url_for('cart') }}">Корзина (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-section">
+            <h2>Каталог Nintendo</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('nintendo_switch_oled_image') }}" alt="Nintendo Switch OLED">
+                    </div>
+                    <h3>Nintendo Switch OLED</h3>
+                    <p class="product-price">39 990 ₽</p>
+                    <p class="product-desc">Консоль с ярким OLED‑экраном 7&quot; и улучшенным звуком для портативной и домашней игры.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('nintendo_switch_image') }}" alt="Nintendo Switch">
+                    </div>
+                    <h3>Nintendo Switch</h3>
+                    <p class="product-price">34 990 ₽</p>
+                    <p class="product-desc">Гибридная консоль: играйте на телевизоре или в портативном режиме где угодно.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('nintendo_switch_lite_image') }}" alt="Nintendo Switch Lite">
+                    </div>
+                    <h3>Nintendo Switch Lite</h3>
+                    <p class="product-price">24 990 ₽</p>
+                    <p class="product-desc">Компактная и лёгкая версия Switch, созданная специально для портативной игры.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('joycon_image') }}" alt="Joy‑Con (L/R)">
+                    </div>
+                    <h3>Joy‑Con (L/R)</h3>
+                    <p class="product-price">8 990 ₽</p>
+                    <p class="product-desc">Пара контроллеров Joy‑Con для совместной игры и точного управления.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('nintendo_switch_pro_controller_image') }}" alt="Nintendo Switch Pro Controller">
+                    </div>
+                    <h3>Nintendo Switch Pro Controller</h3>
+                    <p class="product-price">9 490 ₽</p>
+                    <p class="product-desc">Удобный классический контроллер для длительных игровых сессий дома.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('super_mario_odyssey_image') }}" alt="Super Mario Odyssey">
+                    </div>
+                    <h3>Super Mario Odyssey</h3>
+                    <p class="product-price">5 990 ₽</p>
+                    <p class="product-desc">Классическое приключение Марио в 3D‑мире эксклюзивно для Nintendo Switch.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

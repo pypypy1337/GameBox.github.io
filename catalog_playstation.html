@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBox — Каталог PlayStation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <script defer src="{{ url_for('static', filename='js/cart.js') }}"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <h1>GameBox</h1>
+            <nav class="header-nav">
+                <a href="{{ url_for('index') }}">Главная</a>
+                <a class="cart-link" href="{{ url_for('cart') }}">Корзина (<span id="cart-count">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-section">
+            <h2>Каталог PlayStation</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('ps5_standard_image') }}" alt="PlayStation 5 Standard">
+                    </div>
+                    <h3>PlayStation 5 Standard</h3>
+                    <p class="product-price">79 990 ₽</p>
+                    <p class="product-desc">Консоль нового поколения с дисководом, быстрой SSD‑памятью и поддержкой 4K.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('ps5_digital_image') }}" alt="PlayStation 5 Digital">
+                    </div>
+                    <h3>PlayStation 5 Digital</h3>
+                    <p class="product-price">72 990 ₽</p>
+                    <p class="product-desc">Цифровая версия PS5 без дисковода для любителей игр из PS Store.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('dualsense_image') }}" alt="DualSense контроллер">
+                    </div>
+                    <h3>DualSense контроллер</h3>
+                    <p class="product-price">8 490 ₽</p>
+                    <p class="product-desc">Беспроводной контроллер с тактильной отдачей и адаптивными триггерами.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('horizon_image') }}" alt="Horizon Forbidden West">
+                    </div>
+                    <h3>Игра Horizon Forbidden West</h3>
+                    <p class="product-price">5 990 ₽</p>
+                    <p class="product-desc">Продолжение приключений Элой в открытом мире для PS5.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('ps4_slim_image') }}" alt="PlayStation 4 Slim 1TB">
+                    </div>
+                    <h3>PlayStation 4 Slim 1TB</h3>
+                    <p class="product-price">39 990 ₽</p>
+                    <p class="product-desc">Классическая PS4 с тонким корпусом и жёстким диском на 1 ТБ для большой коллекции игр.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image-wrapper">
+                        <img class="product-image" src="{{ url_for('ps3_image') }}" alt="PlayStation 3 Super Slim 500GB">
+                    </div>
+                    <h3>PlayStation 3 Super Slim 500GB</h3>
+                    <p class="product-price">24 990 ₽</p>
+                    <p class="product-desc">Легендарная консоль прошлого поколения для культовых эксклюзивов PS3.</p>
+                    <button class="product-btn" type="button">В корзину</button>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
